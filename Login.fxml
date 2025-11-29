@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<!--
+  This is the layout file for the Login screen.
+  It contains two input fields (email, password),
+  a Login button, and an error label.
+-->
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="application.LoginController"
+            prefWidth="300" prefHeight="200">
+    <children>
+        <Label text="Email:" layoutX="30" layoutY="40"/>
+        <TextField fx:id="emailField" layoutX="100" layoutY="35" prefWidth="150"/>
+
+        <Label text="Password:" layoutX="30" layoutY="80"/>
+        <PasswordField fx:id="passwordField" layoutX="100" layoutY="75" prefWidth="150"/>
+
+        <Button text="Login" layoutX="180" layoutY="120" onAction="#handleLogin"/>
+
+        <Label fx:id="errorLabel" layoutX="30" layoutY="160"/>
+    </children>
+</AnchorPane>

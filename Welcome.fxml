@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<!--
+  This layout only shows a simple "Welcome" label.
+  It is loaded when the login is successful.
+-->
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="application.WelcomeController"
+            prefWidth="300" prefHeight="150">
+    <children>
+        <Label fx:id="welcomeLabel" layoutX="110" layoutY="60" text="Welcome" />
+    </children>
+</AnchorPane>
